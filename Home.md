@@ -7,6 +7,7 @@ The prerequisites for the development are listed in following paragraph:
   the decision use the CCS was done because of the free availability and possible usage
   also for the development of the low-level software for the Cortex-M4
 - GCC compiler version (Debian 4.9.2.-10) 4.9.2
+
 ##System preparation
 1) Install the Code Composer Studio
 The installation of this software package is provided from the company Texas Instruments and in fact it is the extension for the Eclipse IDE, so it makes this environment handy for more kind of development not only for the embedded systems.
