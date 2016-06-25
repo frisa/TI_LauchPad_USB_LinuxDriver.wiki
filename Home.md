@@ -12,4 +12,5 @@ The prerequisites for the development are listed in following paragraph:
 1) Install the Code Composer Studio
 The installation of this software package is provided from the company Texas Instruments and in fact it is the extension for the Eclipse IDE, so it makes this environment handy for more kind of development not only for the embedded systems.
 The installation work instructions could be found on the following web page: http://www.ti.com/tool/ccstudio
+
 2)Download the linux kernel source tree. 
