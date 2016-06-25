@@ -13,4 +13,4 @@ The prerequisites for the development are listed in following paragraph:
 The installation of this software package is provided from the company Texas Instruments and in fact it is the extension for the Eclipse IDE, so it makes this environment handy for more kind of development not only for the embedded systems.
 The installation work instructions could be found on the following web page: http://www.ti.com/tool/ccstudio
 
-2)Download the linux kernel source tree. Command which gets the kernel source tree is following apt-get source linux-image-$(uname -r) , you can also download it directly as package there is more other options.
+2)Download the linux kernel source tree. Command which gets the kernel source tree is following apt-get source linux-image-$(uname -r) , you can also download it directly as package there is more other options. The best way how to get the version controlled source files for the kernel is to clone the git repository https://github.com/torvalds/linux.git and make checkout for the appropriate kernel version.
