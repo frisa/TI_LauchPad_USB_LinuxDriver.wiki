@@ -1,3 +1,6 @@
+# The simple linux device driver for TI LauchPad
+file:///root/Desktop/TI_LinuxDriver.JPG
+
 #The linux kernel driver (PC side)
 ##System Requirements
 The prerequisites for the development are listed in following paragraph:
