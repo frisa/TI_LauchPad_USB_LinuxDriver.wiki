@@ -33,7 +33,7 @@ There is also necessary to install the linux kernel header tree, so the compiler
 The board could be also programed with the Eclipse IDE. To make the environment running follow the steps here: http://kernelhacks.blogspot.de/2012/11/the-complete-tutorial-for-stellaris_25.html 
 
 ##The working example is shown on the following short movie:
-![Video](https://www.youtube.com/watch?v=JijeiWcjPs8&feature=youtu.be)
+https://www.youtube.com/watch?v=JijeiWcjPs8&feature=youtu.be
 
 
 
