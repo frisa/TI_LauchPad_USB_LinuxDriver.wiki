@@ -1,5 +1,5 @@
 # The simple linux device driver for TI LauchPad
-file:///root/Desktop/TI_LinuxDriver.JPG
+![The title image](https://github.com/frisa/TI_LauchPad_USB_LinuxDriver/blob/master/TI_LinuxDriver.JPG)
 
 #The linux kernel driver (PC side)
 ##System Requirements
