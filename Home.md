@@ -25,3 +25,7 @@ For the development purpose could be also helpful to install the pure kernel, wh
 ### Get the kernel header tree
 There is also necessary to install the linux kernel header tree, so the compiler can use it like include path. The command to do so is following: apt-get install linux-headers-$(uname -r)
 
+# The Cortex-M4 embedded software (Board side)
+## Use the IDE Eclipse for TI Lauchpad
+The board could be also programed with the Eclipse IDE. To make the environment running follow the steps here: http://kernelhacks.blogspot.de/2012/11/the-complete-tutorial-for-stellaris_25.html 
+
