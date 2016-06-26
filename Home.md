@@ -9,7 +9,7 @@ The prerequisites for the development are listed in following paragraph:
 - GCC compiler version (Debian 4.9.2.-10) 4.9.2
 
 ##System preparation
-1) Install the Code Composer Studio
+### Install the Code Composer Studio
 The installation of this software package is provided from the company Texas Instruments and in fact it is the extension for the Eclipse IDE, so it makes this environment handy for more kind of development not only for the embedded systems.
 The installation work instructions could be found on the following web page: http://www.ti.com/tool/ccstudio
 
