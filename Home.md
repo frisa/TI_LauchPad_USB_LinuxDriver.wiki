@@ -1,8 +1,8 @@
 # The simple linux USB device driver for TI LauchPad
 ![The title image](https://github.com/frisa/TI_LauchPad_USB_LinuxDriver/blob/master/TI_LinuxDriver.JPG)
 
-#The linux kernel driver (PC side)
-##System Requirements
+# The linux kernel driver (PC side)
+## System Requirements
 The prerequisites for the development are listed in following paragraph:
 - operation system Linux Debian 8 "Jessie", used kernel version 3.16.0-4-amd64
 - integrated development environment Code Composer Studio Version: 6.1.2.00015
