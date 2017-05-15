@@ -28,6 +28,13 @@ For the development purpose could be also helpful to install the pure kernel, wh
 ### Get the kernel header tree
 There is also necessary to install the linux kernel header tree, so the compiler can use it like include path. The command to do so is following: apt-get install linux-headers-$(uname -r)
 
+## The Kernel Driver handling the TI device
+The device will will control the board in the character device fasion (not the block device) to acces the deivce in the byte-wise. The kernel module, which will be handling the connected hardware device, will contain for simplicity two main logical spaces: 
+- driver, to handle the creation of the device according the vendor and product ID.
+- device, to handle the commands sent/recive to/from the TI board with the write and read commands.
+
+The commented source code can be seen here: https://github.com/frisa/TI_LauchPad_USB_LinuxDriver/blob/master/TI_LauchPad_USB_LinuxKernelDriver/tikmodule.c  
+
 # The Cortex-M4 embedded software (Board side)
 ## Use the IDE Eclipse for TI Lauchpad
 The board could be also programed with the Eclipse IDE. To make the environment running follow the steps here: http://kernelhacks.blogspot.de/2012/11/the-complete-tutorial-for-stellaris_25.html 
